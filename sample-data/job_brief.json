@@ -1,0 +1,16 @@
+{
+  "role": "Backend Engineer II (fictional posting)",
+  "scale": {
+    "1": "Could not describe a structured approach",
+    "2": "Used some structure, but mostly trial and error",
+    "3": "Used a clear, systematic approach",
+    "4": "Systematic approach plus clear communication of the outcome"
+  },
+  "competencies": [
+    { "id": "debugging", "name": "Debugging under ambiguity", "question": "Tell me about a time you diagnosed a bug with no clear reproduction steps." },
+    { "id": "disagreement", "name": "Handling disagreement", "question": "Tell me about a time you disagreed with a technical decision." },
+    { "id": "ownership", "name": "Ownership under pressure", "question": "Tell me about a time a deadline was at risk." },
+    { "id": "mentoring", "name": "Mentoring", "question": "Tell me about a time you helped a teammate grow." },
+    { "id": "code-review", "name": "Code review quality", "question": "Walk me through a meaningful piece of feedback you gave in a code review." }
+  ]
+}

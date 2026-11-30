@@ -1,0 +1,11 @@
+{
+  "name": "hiring-scorecard-kit",
+  "version": "1.0.0",
+  "description": "Local structured-hiring tool: turns a job brief into competencies and anchored scoring, then surfaces evidence gaps and disagreements between two independent interviewer scorecards.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  }
+}

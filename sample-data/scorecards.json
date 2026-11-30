@@ -1,0 +1,22 @@
+[
+  {
+    "interviewer": "Priya",
+    "entries": {
+      "debugging": { "evidence": "Described checking logs, forming three hypotheses, ruling out two systematically, and found the root cause in a DB connection pool exhaustion.", "score": 4 },
+      "disagreement": { "evidence": "Gave a vague answer; mostly agreed to go along rather than describing real pushback.", "score": 2 },
+      "ownership": { "evidence": "", "score": null },
+      "mentoring": { "evidence": "Explained pairing with a junior engineer for two weeks on a feature; the junior now owns that area.", "score": 3 },
+      "code-review": { "evidence": "Walked through a PR comment catching a race condition, with a specific suggested fix and a test case.", "score": 4 }
+    }
+  },
+  {
+    "interviewer": "Sam",
+    "entries": {
+      "debugging": { "evidence": "Said they \"just tried stuff until it worked\" with no hypothesis structure mentioned.", "score": 2 },
+      "disagreement": { "evidence": "Pushed back on a schema design the night before launch, escalated respectfully, and the team changed approach.", "score": 4 },
+      "ownership": { "evidence": "Described negotiating scope down with the PM to hit the deadline without cutting corners on tests.", "score": 3 },
+      "mentoring": { "evidence": "", "score": null },
+      "code-review": { "evidence": "Described a thorough review catching an edge case in error handling, with a proposed fix.", "score": 4 }
+    }
+  }
+]
